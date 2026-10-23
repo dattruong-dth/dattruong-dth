@@ -24,7 +24,7 @@ Hi! My name is <strong>Dat</strong>, I'm currently studying <strong>Computer Sci
     </td>
     <td align="center">
       <img src="https://cdn-icons-png.flaticon.com/128/3059/3059446.png" alt="Phone" height="50"><br>
-      0902958405
+      0902958403
     </td>
   </tr>
 </table>
