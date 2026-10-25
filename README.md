@@ -19,7 +19,7 @@ Hi! My name is <strong>Dat</strong>, I'm currently studying <strong>Computer Sci
     <td align="center">
       <a href="mailto:thd4405@gmail.com">
         <img src="https://ssl.gstatic.com/ui/v1/icons/mail/rfr/gmail.ico" alt="Gmail" height="50"><br>
-        realdattruong@gmail.com
+        thd4405@gmail.com
       </a>
     </td>
     <td align="center">
